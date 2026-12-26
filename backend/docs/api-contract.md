@@ -23,7 +23,7 @@ Copy `.env.example` to `.env` and fill in values before running.
 ## Running tests
 
 ```bash
-cd upload-api
+cd backend
 mvn test       # runs all 17 tests against H2 in-memory DB (no MySQL needed)
 mvn compile    # compiles production sources
 ```
